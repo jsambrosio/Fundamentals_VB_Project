@@ -1,0 +1,14 @@
+C:\Users\A533175\Desktop\Volvo\Formation\VB.net\Fundamentals_VB_Project\Fundamentals_VB_Project\bin\Debug\net8.0\Fundamentals_VB_Project.exe
+C:\Users\A533175\Desktop\Volvo\Formation\VB.net\Fundamentals_VB_Project\Fundamentals_VB_Project\bin\Debug\net8.0\Fundamentals_VB_Project.deps.json
+C:\Users\A533175\Desktop\Volvo\Formation\VB.net\Fundamentals_VB_Project\Fundamentals_VB_Project\bin\Debug\net8.0\Fundamentals_VB_Project.runtimeconfig.json
+C:\Users\A533175\Desktop\Volvo\Formation\VB.net\Fundamentals_VB_Project\Fundamentals_VB_Project\bin\Debug\net8.0\Fundamentals_VB_Project.dll
+C:\Users\A533175\Desktop\Volvo\Formation\VB.net\Fundamentals_VB_Project\Fundamentals_VB_Project\bin\Debug\net8.0\Fundamentals_VB_Project.pdb
+C:\Users\A533175\Desktop\Volvo\Formation\VB.net\Fundamentals_VB_Project\Fundamentals_VB_Project\obj\Debug\net8.0\Fundamentals_VB_Project.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\A533175\Desktop\Volvo\Formation\VB.net\Fundamentals_VB_Project\Fundamentals_VB_Project\obj\Debug\net8.0\Fundamentals_VB_Project.AssemblyInfoInputs.cache
+C:\Users\A533175\Desktop\Volvo\Formation\VB.net\Fundamentals_VB_Project\Fundamentals_VB_Project\obj\Debug\net8.0\Fundamentals_VB_Project.AssemblyInfo.vb
+C:\Users\A533175\Desktop\Volvo\Formation\VB.net\Fundamentals_VB_Project\Fundamentals_VB_Project\obj\Debug\net8.0\Fundamentals_VB_Project.vbproj.CoreCompileInputs.cache
+C:\Users\A533175\Desktop\Volvo\Formation\VB.net\Fundamentals_VB_Project\Fundamentals_VB_Project\obj\Debug\net8.0\Fundamentals_VB_Project.dll
+C:\Users\A533175\Desktop\Volvo\Formation\VB.net\Fundamentals_VB_Project\Fundamentals_VB_Project\obj\Debug\net8.0\refint\Fundamentals_VB_Project.dll
+C:\Users\A533175\Desktop\Volvo\Formation\VB.net\Fundamentals_VB_Project\Fundamentals_VB_Project\obj\Debug\net8.0\Fundamentals_VB_Project.pdb
+C:\Users\A533175\Desktop\Volvo\Formation\VB.net\Fundamentals_VB_Project\Fundamentals_VB_Project\obj\Debug\net8.0\Fundamentals_VB_Project.genruntimeconfig.cache
+C:\Users\A533175\Desktop\Volvo\Formation\VB.net\Fundamentals_VB_Project\Fundamentals_VB_Project\obj\Debug\net8.0\ref\Fundamentals_VB_Project.dll
